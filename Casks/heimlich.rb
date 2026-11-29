@@ -1,6 +1,6 @@
 cask "heimlich" do
-  version "0.3.0"
-  sha256 "e671c2406517d07ea39719ce9ff0c2913756a82ac9e2af4d565a19d26374831a"
+  version "0.4.0"
+  sha256 "dc764815b96cdd3e70b0a1c856659de1f9aa67f4984c73b426990e5a9948508c"
 
   url "https://github.com/isdaniarf/heimlich/releases/download/v#{version}/Heimlich-#{version}-arm64.zip"
   name "Heimlich"
